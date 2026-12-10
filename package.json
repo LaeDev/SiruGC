@@ -11,7 +11,7 @@
   "type": "commonjs",
   "dependencies": {
     "web-push": "^3.6.7",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "engines": {
     "node": ">=18"
